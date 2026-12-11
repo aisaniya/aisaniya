@@ -26,17 +26,36 @@
 
 ---
 
-### 🌿 近期足迹
+### 🎮 站内接力贪吃蛇
 
+<!-- SNAKE_GAME:START -->
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub 贡献贪吃蛇动画" src="https://raw.githubusercontent.com/aisaniya/aisaniya/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-game.svg?v=0" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/snake-game-light.svg?v=0" />
+    <img src="./assets/snake-game.svg?v=0" width="100%" alt="站内接力贪吃蛇棋盘" />
   </picture>
 </div>
 
-<br/>
+<div align="center">
+  <p>
+    <a href="https://github.com/aisaniya/aisaniya/issues/new?title=snake%3Aup&body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%E4%B8%8B%E6%96%B9%20%2A%2ACreate%2A%2A%20%E5%8D%B3%E5%8F%AF%E6%89%A7%E8%A1%8C%E3%80%8C%E5%90%91%E4%B8%8A%E8%B5%B0%E4%B8%80%E6%AD%A5%E3%80%8D%E3%80%82%0A%E6%8F%90%E4%BA%A4%E5%90%8E%20GitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E4%B8%BB%E9%A1%B5%E6%A3%8B%E7%9B%98%E5%B9%B6%E5%85%B3%E9%97%AD%E6%9C%AC%20Issue%EF%BC%88%E7%BA%A6%2010%E2%80%9320%20%E7%A7%92%EF%BC%89%E3%80%82"><b>⬆️ 向上</b></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/aisaniya/aisaniya/issues/new?title=snake%3Adown&body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%E4%B8%8B%E6%96%B9%20%2A%2ACreate%2A%2A%20%E5%8D%B3%E5%8F%AF%E6%89%A7%E8%A1%8C%E3%80%8C%E5%90%91%E4%B8%8B%E8%B5%B0%E4%B8%80%E6%AD%A5%E3%80%8D%E3%80%82%0A%E6%8F%90%E4%BA%A4%E5%90%8E%20GitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E4%B8%BB%E9%A1%B5%E6%A3%8B%E7%9B%98%E5%B9%B6%E5%85%B3%E9%97%AD%E6%9C%AC%20Issue%EF%BC%88%E7%BA%A6%2010%E2%80%9320%20%E7%A7%92%EF%BC%89%E3%80%82"><b>⬇️ 向下</b></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/aisaniya/aisaniya/issues/new?title=snake%3Aleft&body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%E4%B8%8B%E6%96%B9%20%2A%2ACreate%2A%2A%20%E5%8D%B3%E5%8F%AF%E6%89%A7%E8%A1%8C%E3%80%8C%E5%90%91%E5%B7%A6%E8%B5%B0%E4%B8%80%E6%AD%A5%E3%80%8D%E3%80%82%0A%E6%8F%90%E4%BA%A4%E5%90%8E%20GitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E4%B8%BB%E9%A1%B5%E6%A3%8B%E7%9B%98%E5%B9%B6%E5%85%B3%E9%97%AD%E6%9C%AC%20Issue%EF%BC%88%E7%BA%A6%2010%E2%80%9320%20%E7%A7%92%EF%BC%89%E3%80%82"><b>⬅️ 向左</b></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/aisaniya/aisaniya/issues/new?title=snake%3Aright&body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%E4%B8%8B%E6%96%B9%20%2A%2ACreate%2A%2A%20%E5%8D%B3%E5%8F%AF%E6%89%A7%E8%A1%8C%E3%80%8C%E5%90%91%E5%8F%B3%E8%B5%B0%E4%B8%80%E6%AD%A5%E3%80%8D%E3%80%82%0A%E6%8F%90%E4%BA%A4%E5%90%8E%20GitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E4%B8%BB%E9%A1%B5%E6%A3%8B%E7%9B%98%E5%B9%B6%E5%85%B3%E9%97%AD%E6%9C%AC%20Issue%EF%BC%88%E7%BA%A6%2010%E2%80%9320%20%E7%A7%92%EF%BC%89%E3%80%82"><b>➡️ 向右</b></a>
+    &nbsp;&nbsp;｜&nbsp;&nbsp;
+    <a href="https://github.com/aisaniya/aisaniya/issues/new?title=snake%3Areset&body=%E7%9B%B4%E6%8E%A5%E7%82%B9%E5%87%BB%E4%B8%8B%E6%96%B9%20%2A%2ACreate%2A%2A%20%E5%8D%B3%E5%8F%AF%E6%89%A7%E8%A1%8C%E3%80%8C%E9%87%8D%E6%96%B0%E5%BC%80%E5%A7%8B%E4%B8%80%E5%B1%80%E3%80%8D%E3%80%82%0A%E6%8F%90%E4%BA%A4%E5%90%8E%20GitHub%20Actions%20%E4%BC%9A%E8%87%AA%E5%8A%A8%E6%9B%B4%E6%96%B0%E4%B8%BB%E9%A1%B5%E6%A3%8B%E7%9B%98%E5%B9%B6%E5%85%B3%E9%97%AD%E6%9C%AC%20Issue%EF%BC%88%E7%BA%A6%2010%E2%80%9320%20%E7%A7%92%EF%BC%89%E3%80%82"><b>🔄 重新开始</b></a>
+  </p>
+  <sub>当前得分：<b>0</b> · 历史最高：<b>0</b> · 最近一步：<code>等待第一位玩家</code>（点击方向提交 Issue 即可接力走一步，约 10–20 秒自动刷新）</sub>
+</div>
+<!-- SNAKE_GAME:END -->
+
+---
+
+### 🌿 近期足迹
 
 <div align="center">
   <table border="0" style="border: none;">

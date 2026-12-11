@@ -1,0 +1,30 @@
+{
+  "width": 16,
+  "height": 9,
+  "snake": [
+    [
+      6,
+      4
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      4,
+      4
+    ]
+  ],
+  "direction": "right",
+  "food": [
+    11,
+    4
+  ],
+  "score": 0,
+  "best_score": 0,
+  "moves": 0,
+  "total_moves": 0,
+  "status": "playing",
+  "last_player": "",
+  "last_action": ""
+}
