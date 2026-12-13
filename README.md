@@ -39,29 +39,20 @@
 <br/>
 
 <div align="center">
-  <table border="0" style="border: none;">
-    <tr>
-      <td width="50%" align="center" style="border: none;">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=aisaniya&show_icons=true&locale=cn&theme=dark&hide_border=true&bg_color=0D1520&title_color=38BDF8&icon_color=08BBDF&text_color=E2E8F0" />
-          <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=aisaniya&show_icons=true&locale=cn&hide_border=true&bg_color=F8FCFE&title_color=0284C7&icon_color=08BBDF&text_color=334155" />
-          <img src="https://github-stats-extended.vercel.app/api?username=aisaniya&show_icons=true&locale=cn&theme=dark&hide_border=true&bg_color=0D1520&title_color=38BDF8&icon_color=08BBDF&text_color=E2E8F0" width="100%" alt="GitHub 数据统计" />
-        </picture>
-      </td>
-      <td width="50%" align="center" style="border: none;">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=aisaniya&layout=donut&locale=cn&theme=dark&hide_border=true&bg_color=0D1520&title_color=38BDF8&text_color=E2E8F0" />
-          <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=aisaniya&layout=donut&locale=cn&hide_border=true&bg_color=F8FCFE&title_color=0284C7&text_color=334155" />
-          <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=aisaniya&layout=donut&locale=cn&theme=dark&hide_border=true&bg_color=0D1520&title_color=38BDF8&text_color=E2E8F0" width="100%" alt="常用语言分布" />
-        </picture>
-      </td>
-    </tr>
-  </table>
-
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aisaniya&theme=dark&locale=zh_Hans&hide_border=true&background=0D1520&ring=08BBDF&fire=38BDF8&currStreakLabel=38BDF8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=aisaniya&locale=zh_Hans&hide_border=true&background=F8FCFE&ring=08BBDF&fire=0284C7&currStreakLabel=0284C7&sideNums=0F172A&currStreakNum=0F172A&sideLabels=334155&dates=64748B" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=aisaniya&theme=dark&locale=zh_Hans&hide_border=true&background=0D1520&ring=08BBDF&fire=38BDF8&currStreakLabel=38BDF8" width="100%" alt="连续提交记录" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/stats-overview-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/stats-overview-light.svg" />
+    <img src="https://raw.githubusercontent.com/aisaniya/aisaniya/output/stats-overview-dark.svg" width="100%" alt="GitHub 数据概览与常用语言分布" />
+  </picture>
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aisaniya/aisaniya/output/streak-light.svg" />
+    <img src="https://raw.githubusercontent.com/aisaniya/aisaniya/output/streak-dark.svg" width="100%" alt="连续提交记录" />
   </picture>
 </div>
 
