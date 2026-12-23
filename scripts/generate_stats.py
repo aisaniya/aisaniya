@@ -446,7 +446,7 @@ def render_overview_svg(stats: dict, theme: str) -> str:
     w, h = 900, 228
 
     metrics = [
-        ("获标星数", f"{stats['stars']:,}", "含关联仓库"),
+        ("获标星数", f"{stats['stars']:,}", "累计获星"),
         ("累计贡献", f"{stats['streak']['total']:,}", "全时段同步"),
         ("PR / Issue", f"{stats['prs']} / {stats['issues']}", "协作记录"),
         ("原创仓库", f"{stats['repos']}", "不含 Fork"),
