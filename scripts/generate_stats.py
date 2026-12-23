@@ -17,6 +17,7 @@ from pathlib import Path
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "aisaniya")
 EXTRA_ORGS = [o.strip() for o in os.environ.get("EXTRA_ORGS", "Wmimo").split(",") if o.strip()]
+EXTRA_REPOS = [r.strip() for r in os.environ.get("EXTRA_REPOS", "KaringX/karing,KaringX/clashmi").split(",") if r.strip()]
 OUT_DIR = Path(os.environ.get("OUT_DIR", "dist"))
 TZ_CN = dt.timezone(dt.timedelta(hours=8))
 
@@ -227,6 +228,34 @@ def fetch_via_graphql(token: str) -> dict:
         except Exception as exc:
             print(f"[warn] skip org {org}: {exc}", file=sys.stderr)
 
+    # Also include specific extra repositories (e.g. KaringX/karing, KaringX/clashmi)
+    repo_query = """
+    query($owner: String!, $name: String!) {
+      repository(owner: $owner, name: $name) {
+        nameWithOwner
+        stargazerCount
+        isPrivate
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node { name color }
+          }
+        }
+      }
+    }
+    """
+    for full_name in EXTRA_REPOS:
+        if "/" not in full_name:
+            continue
+        owner, name = full_name.split("/", 1)
+        try:
+            repo_data = graphql(repo_query, {"owner": owner, "name": name}, token)
+            repo_obj = repo_data.get("repository")
+            if repo_obj:
+                ingest_repos([repo_obj])
+        except Exception as exc:
+            print(f"[warn] skip repo {full_name}: {exc}", file=sys.stderr)
+
     # Fetch contribution calendar across all years
     year_query = """
     query($login: String!, $from: DateTime!, $to: DateTime!) {
@@ -294,6 +323,13 @@ def fetch_local_fallback() -> dict:
     for org in EXTRA_ORGS:
         try:
             org_repos.extend(rest_get(f"https://api.github.com/orgs/{org}/repos?per_page=50"))
+        except Exception:
+            pass
+    for full_name in EXTRA_REPOS:
+        if "/" not in full_name:
+            continue
+        try:
+            org_repos.append(rest_get(f"https://api.github.com/repos/{full_name}"))
         except Exception:
             pass
 
@@ -410,7 +446,7 @@ def render_overview_svg(stats: dict, theme: str) -> str:
     w, h = 900, 228
 
     metrics = [
-        ("获标星数", f"{stats['stars']:,}", "含 @Wmimo"),
+        ("获标星数", f"{stats['stars']:,}", "含关联仓库"),
         ("累计贡献", f"{stats['streak']['total']:,}", "全时段同步"),
         ("PR / Issue", f"{stats['prs']} / {stats['issues']}", "协作记录"),
         ("原创仓库", f"{stats['repos']}", "不含 Fork"),

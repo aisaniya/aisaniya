@@ -27,6 +27,7 @@ jobs:
         env:
           GITHUB_USERNAME: aisaniya
           EXTRA_ORGS: Wmimo
+          EXTRA_REPOS: KaringX/karing,KaringX/clashmi
           OUT_DIR: dist
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
