@@ -1,0 +1,52 @@
+{
+  "name": "Asniya",
+  "login": "aisaniya",
+  "created_date": "2022-06-02",
+  "stars": 28588,
+  "repos": 15,
+  "prs": 13,
+  "issues": 4,
+  "followers": 23,
+  "langs": [
+    {
+      "name": "Dart",
+      "pct": 56.8,
+      "color": "#00B4AB"
+    },
+    {
+      "name": "Rust",
+      "pct": 30.9,
+      "color": "#dea584"
+    },
+    {
+      "name": "JavaScript",
+      "pct": 3.3,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "pct": 2.3,
+      "color": "#3178c6"
+    },
+    {
+      "name": "CSS",
+      "pct": 1.2,
+      "color": "#663399"
+    },
+    {
+      "name": "Kotlin",
+      "pct": 1.1,
+      "color": "#A97BFF"
+    }
+  ],
+  "streak": {
+    "total": 2159,
+    "current": 8,
+    "current_start": "2026-12-25",
+    "current_end": "2027-01-01",
+    "longest": 20,
+    "longest_start": "2026-10-15",
+    "longest_end": "2026-11-03"
+  },
+  "updated_at": "01-02 14:39"
+}
